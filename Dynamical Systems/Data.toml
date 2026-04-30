@@ -1,0 +1,29 @@
+data_config_version = 0
+uuid = "3e7c74b9-4824-4f1b-88c3-576db5897a7d"
+name = "Dynamical Systems"
+plugins = ["store", "defaults", "memorise"]
+
+[config.defaults.storage._]
+checksum = "auto"
+
+[["CRC265 Dynamical Systems"]]
+uuid = "f10fff5d-f258-4eb8-988a-1bec12bceec8"
+
+    [["CRC265 Dynamical Systems".loader]]
+    driver = "julia"
+    path = "scripts/dynamical.jl"
+    type = "DataFrames.DataFrame"
+
+        ["CRC265 Dynamical Systems".loader.arguments]
+        "data#CRC265 Forms" = "📇DATASET<<CRC265 Forms::DataFrames.DataFrame>>"
+
+[["CRC265 Forms"]]
+uuid = "ba357026-bea0-4a11-ab7e-45cbc871db8e"
+
+    [["CRC265 Forms".storage]]
+    driver = "filesystem"
+    checksum = "k12:a9d0856a5a401e554bcc9b9837a2b8ba"
+    path = "/Users/carlbittendorf/Documents/Projects/AmbulatoryAssessmentDatasets/CRC265/clean/CRC265 Forms.csv"
+
+    [["CRC265 Forms".loader]]
+    driver = "csv"
